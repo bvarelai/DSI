@@ -19,24 +19,36 @@
 ## Resposabilidad única (**S**ingle responsibility)
 - Haz una sola cosa, pero hazla bien.
 - Una clase solo tiene una razón para cambiar.
+ 
 ![alt text](image.png)
+
 ![alt text](image-1.png)
 ## Principio de abierto-cerrado (**O**pen-closed principle)
 - Permitir (estar abiertos) la extension, pero (estar cerrados) no la modificación.
+ 
 ![alt text](image-2.png)
+
 ![alt text](image-3.png)
+
 ![alt text](image-4.png)
 - No es posible cerrar clases ante ningún tipo de cambio. El diseñador debe elegir los tipos de cambios ante los cuales cerrar. (Los cuadrados deben dibujarse antes que los círculos ==> Política de ordenamiento.)
+
 ![alt text](image-5.png)
 ## Principio de sustitucion de Liskov(**L**iskov substitution principle)
 - Una clase debe encajar donde la superclase encaje.
+ 
 ![alt text](image-6.png)  
+
 ![alt text](image-7.png)
 ## Segregación de interfaces (**I**nterface segregation)
 - Tener varias interfaces especificas, no solamente una.
+
 ![alt text](image-8.png)
+
 ![alt text](image-9.png)  
 ## Inversión de dependencia (**D**ependency inversion)
 - Depender de abstracciones, no de implementaciones.
+
 ![alt text](image-10.png)
+
 ![alt text](image-11.png)
